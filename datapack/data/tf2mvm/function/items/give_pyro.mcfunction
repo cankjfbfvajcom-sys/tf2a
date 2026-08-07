@@ -1,0 +1,3 @@
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Flamethrower","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210003.0]},minecraft:custom_data={tf2mvm:"flamethrower"}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Shotgun","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210011.0]},minecraft:custom_data={tf2mvm:"shotgun"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:iron_axe[minecraft:item_name='{"text":"Fire Axe","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210013.0]},minecraft:custom_data={tf2mvm:"fire_axe"}] 1

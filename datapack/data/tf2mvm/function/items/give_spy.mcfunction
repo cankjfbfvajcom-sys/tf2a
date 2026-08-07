@@ -1,0 +1,4 @@
+give @s minecraft:iron_sword[minecraft:item_name='{"text":"Knife","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210004.0]},minecraft:custom_data={tf2mvm:"knife"}] 1
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Disguise Kit","color":"dark_purple","italic":false}',minecraft:custom_model_data={floats:[210006.0]},minecraft:custom_data={tf2mvm:"disguise_kit"}] 1
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Invis Watch","color":"gray","italic":false}',minecraft:custom_model_data={floats:[210007.0]},minecraft:custom_data={tf2mvm:"invis_watch"}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Revolver","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210008.0]},minecraft:custom_data={tf2mvm:"revolver"},minecraft:enchantments={"minecraft:quick_charge":3}] 1

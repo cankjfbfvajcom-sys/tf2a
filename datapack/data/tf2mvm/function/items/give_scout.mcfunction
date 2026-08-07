@@ -1,0 +1,3 @@
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Scattergun","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210001.0]},minecraft:custom_data={tf2mvm:"scattergun"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Pistol","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210009.0]},minecraft:custom_data={tf2mvm:"pistol"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:wooden_sword[minecraft:item_name='{"text":"Bat","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210010.0]},minecraft:custom_data={tf2mvm:"bat"}] 1

@@ -1,0 +1,3 @@
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Rocket Launcher","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210002.0]},minecraft:custom_data={tf2mvm:"rocket_launcher"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Shotgun","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210011.0]},minecraft:custom_data={tf2mvm:"shotgun"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:iron_shovel[minecraft:item_name='{"text":"Shovel","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210012.0]},minecraft:custom_data={tf2mvm:"shovel"}] 1
