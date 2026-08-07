@@ -1,3 +1,3 @@
-give @s minecraft:crossbow[minecraft:item_name='{"text":"Grenade Launcher","color":"gold","italic":false}',minecraft:custom_model_data=210014,minecraft:custom_data={tf2mvm:"grenade_launcher"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
-give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Stickybomb Launcher","color":"gold","italic":false}',minecraft:custom_model_data=210015,minecraft:custom_data={tf2mvm:"sticky_launcher"}] 1
-give @s minecraft:iron_sword[minecraft:item_name='{"text":"Bottle","color":"gold","italic":false}',minecraft:custom_model_data=210016,minecraft:custom_data={tf2mvm:"bottle"}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Grenade Launcher","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210014.0]},minecraft:custom_data={tf2mvm:"grenade_launcher"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Stickybomb Launcher","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210015.0]},minecraft:custom_data={tf2mvm:"sticky_launcher"}] 1
+give @s minecraft:iron_sword[minecraft:item_name='{"text":"Bottle","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210016.0]},minecraft:custom_data={tf2mvm:"bottle"}] 1

@@ -1,1 +1,19 @@
-{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","cases":[{"when":210012,"model":{"type":"minecraft:model","model":"tf2mvm:item/shovel"}}],"fallback":{"type":"minecraft:model","model":"minecraft:item/iron_shovel"}}}
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": 210012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/shovel"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_shovel"
+    }
+  }
+}

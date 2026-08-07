@@ -1,3 +1,3 @@
-give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Medi Gun","color":"gold","italic":false}',minecraft:custom_model_data=210019,minecraft:custom_data={tf2mvm:"medigun"}] 1
-give @s minecraft:crossbow[minecraft:item_name='{"text":"Syringe Gun","color":"gold","italic":false}',minecraft:custom_model_data=210020,minecraft:custom_data={tf2mvm:"syringe_gun"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
-give @s minecraft:iron_sword[minecraft:item_name='{"text":"Bonesaw","color":"gold","italic":false}',minecraft:custom_model_data=210021,minecraft:custom_data={tf2mvm:"bonesaw"}] 1
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"Medi Gun","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210019.0]},minecraft:custom_data={tf2mvm:"medigun"}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Syringe Gun","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210020.0]},minecraft:custom_data={tf2mvm:"syringe_gun"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:iron_sword[minecraft:item_name='{"text":"Bonesaw","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210021.0]},minecraft:custom_data={tf2mvm:"bonesaw"}] 1

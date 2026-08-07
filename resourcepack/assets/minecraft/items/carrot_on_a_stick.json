@@ -3,14 +3,59 @@
     "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "cases": [
-      {"when": 210003, "model": {"type": "minecraft:model", "model": "tf2mvm:item/flamethrower"}},
-      {"when": 210005, "model": {"type": "minecraft:model", "model": "tf2mvm:item/wrench"}},
-      {"when": 210006, "model": {"type": "minecraft:model", "model": "tf2mvm:item/disguise_kit"}},
-      {"when": 210007, "model": {"type": "minecraft:model", "model": "tf2mvm:item/invis_watch"}},
-      {"when": 210015, "model": {"type": "minecraft:model", "model": "tf2mvm:item/sticky_launcher"}},
-      {"when": 210017, "model": {"type": "minecraft:model", "model": "tf2mvm:item/minigun"}},
-      {"when": 210019, "model": {"type": "minecraft:model", "model": "tf2mvm:item/medigun"}}
+      {
+        "when": 210003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/flamethrower"
+        }
+      },
+      {
+        "when": 210005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/wrench"
+        }
+      },
+      {
+        "when": 210006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/disguise_kit"
+        }
+      },
+      {
+        "when": 210007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/invis_watch"
+        }
+      },
+      {
+        "when": 210015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/sticky_launcher"
+        }
+      },
+      {
+        "when": 210017.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/minigun"
+        }
+      },
+      {
+        "when": 210019.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "tf2mvm:item/medigun"
+        }
+      }
     ],
-    "fallback": {"type": "minecraft:model", "model": "minecraft:item/carrot_on_a_stick"}
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/carrot_on_a_stick"
+    }
   }
 }

@@ -1,3 +1,3 @@
-give @s minecraft:crossbow[minecraft:item_name='{"text":"Sniper Rifle","color":"gold","italic":false}',minecraft:custom_model_data=210022,minecraft:custom_data={tf2mvm:"sniper_rifle"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
-give @s minecraft:crossbow[minecraft:item_name='{"text":"SMG","color":"gold","italic":false}',minecraft:custom_model_data=210023,minecraft:custom_data={tf2mvm:"smg"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
-give @s minecraft:iron_sword[minecraft:item_name='{"text":"Kukri","color":"gold","italic":false}',minecraft:custom_model_data=210024,minecraft:custom_data={tf2mvm:"kukri"}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"Sniper Rifle","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210022.0]},minecraft:custom_data={tf2mvm:"sniper_rifle"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:crossbow[minecraft:item_name='{"text":"SMG","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210023.0]},minecraft:custom_data={tf2mvm:"smg"},minecraft:enchantments={"minecraft:quick_charge":3}] 1
+give @s minecraft:iron_sword[minecraft:item_name='{"text":"Kukri","color":"gold","italic":false}',minecraft:custom_model_data={floats:[210024.0]},minecraft:custom_data={tf2mvm:"kukri"}] 1
