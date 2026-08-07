@@ -1,0 +1,1 @@
+summon husk ~ ~ ~ {Tags:["tf2_robot","tf2_giant"],CustomName:'{"text":"Giant Robot"}',Health:120f,Attributes:[{id:"minecraft:generic.max_health",base:120},{id:"minecraft:generic.scale",base:1.6},{id:"minecraft:generic.movement_speed",base:0.18}],ArmorItems:[{},{},{},{id:"minecraft:diamond_helmet",count:1}],HandItems:[{id:"minecraft:crossbow",count:1},{}]}

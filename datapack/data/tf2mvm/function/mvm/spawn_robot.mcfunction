@@ -1,0 +1,1 @@
+summon zombie ~ ~ ~ {Tags:["tf2_robot"],CustomName:'{"text":"Robot Grunt"}',Health:30f,Attributes:[{id:"minecraft:generic.max_health",base:30},{id:"minecraft:generic.movement_speed",base:0.28}],ArmorItems:[{},{},{},{id:"minecraft:iron_helmet",count:1}],HandItems:[{id:"minecraft:crossbow",count:1},{}]}

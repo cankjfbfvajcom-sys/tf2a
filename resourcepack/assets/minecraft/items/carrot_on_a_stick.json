@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {"when": 210003, "model": {"type": "minecraft:model", "model": "tf2mvm:item/flamethrower"}},
+      {"when": 210004, "model": {"type": "minecraft:model", "model": "tf2mvm:item/knife"}},
+      {"when": 210005, "model": {"type": "minecraft:model", "model": "tf2mvm:item/wrench"}}
+    ],
+    "fallback": {"type": "minecraft:model", "model": "minecraft:item/carrot_on_a_stick"}
+  }
+}
