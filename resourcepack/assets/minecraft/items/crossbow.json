@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {"when": 210001, "model": {"type": "minecraft:model", "model": "tf2mvm:item/scattergun"}},
+      {"when": 210002, "model": {"type": "minecraft:model", "model": "tf2mvm:item/rocket_launcher"}},
+      {"when": 210008, "model": {"type": "minecraft:model", "model": "tf2mvm:item/revolver"}},
+      {"when": 210009, "model": {"type": "minecraft:model", "model": "tf2mvm:item/pistol"}},
+      {"when": 210011, "model": {"type": "minecraft:model", "model": "tf2mvm:item/shotgun"}},
+      {"when": 210014, "model": {"type": "minecraft:model", "model": "tf2mvm:item/grenade_launcher"}},
+      {"when": 210020, "model": {"type": "minecraft:model", "model": "tf2mvm:item/syringe_gun"}},
+      {"when": 210022, "model": {"type": "minecraft:model", "model": "tf2mvm:item/sniper_rifle"}},
+      {"when": 210023, "model": {"type": "minecraft:model", "model": "tf2mvm:item/smg"}}
+    ],
+    "fallback": {"type": "minecraft:model", "model": "minecraft:item/crossbow"}
+  }
+}
