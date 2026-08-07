@@ -12,6 +12,7 @@ This repository contains a vanilla Java Edition **datapack** and companion **res
 1. Copy `datapack/` into your world's `datapacks` folder.
 2. Copy `resourcepack/` into your client `resourcepacks` folder and enable it.
 3. Run `/reload`.
+4. Before pushing, run `./tools/check_pack.sh` to catch JSON errors and Git conflict markers.
 
 ## Gameplay commands
 
@@ -48,4 +49,4 @@ Start an MvM test wave:
 - Spy gets Revolver, Knife, Disguise Kit, Invis Watch, mask swapping, cloak, and knife backstab critical damage.
 - MvM robot and giant robot spawn functions are included for wave prototyping.
 
-The pack is command-only, so several weapons are gameplay placeholders backed by correct loadout items and model hooks. It is ready to extend with custom arena paths, upgrades, money drops, robot subclasses, and real custom textures.
+The README is resolved to the expanded nine-class list above; it must not contain Git conflict markers such as `<<<<<<<`, `=======`, or `>>>>>>>`. The pack is command-only, so several weapons are gameplay placeholders backed by correct loadout items and model hooks. It is ready to extend with custom arena paths, upgrades, money drops, robot subclasses, and real custom textures.
